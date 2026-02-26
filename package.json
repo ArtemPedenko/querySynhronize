@@ -1,6 +1,6 @@
 {
   "name": "query-synchronize",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Framework-agnostic URL query <-> filters synchronization",
   "type": "module",
   "main": "./dist/index.cjs",
