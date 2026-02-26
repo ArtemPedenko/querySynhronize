@@ -30,6 +30,14 @@
     "react",
     "vue"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArtemPedenko/querySynhronize.git"
+  },
+  "homepage": "https://github.com/ArtemPedenko/querySynhronize#readme",
+  "bugs": {
+    "url": "https://github.com/ArtemPedenko/querySynhronize/issues"
+  },
   "license": "MIT",
   "devDependencies": {
     "tsup": "^8.3.5",
