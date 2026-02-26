@@ -1,0 +1,38 @@
+{
+  "name": "query-synchronize",
+  "version": "0.1.4",
+  "description": "Framework-agnostic URL query <-> filters synchronization",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts",
+    "check": "tsc --noEmit",
+    "dev": "tsc -w --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "query",
+    "router",
+    "filters",
+    "url",
+    "react",
+    "vue"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.3.5",
+    "typescript": "^5.6.3"
+  }
+}
