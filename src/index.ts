@@ -23,6 +23,8 @@ export type InferFilterValues<S extends Record<string, FilterCodec<unknown>>> = 
 	[K in keyof S]: S[K] extends FilterCodec<infer V> ? V : never;
 };
 
+export function numberCodec(defaultValue: number): FilterCodec<number>;
+export function numberCodec(defaultValue?: null): FilterCodec<number | null>;
 export function numberCodec(defaultValue: number | null = null): FilterCodec<number | null> {
 	return {
 		parse(value) {
@@ -39,6 +41,8 @@ export function numberCodec(defaultValue: number | null = null): FilterCodec<num
 	};
 }
 
+export function stringCodec(defaultValue: string): FilterCodec<string>;
+export function stringCodec(defaultValue?: null): FilterCodec<string | null>;
 export function stringCodec(defaultValue: string | null = null): FilterCodec<string | null> {
 	return {
 		parse(value) {
