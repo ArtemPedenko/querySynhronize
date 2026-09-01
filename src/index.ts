@@ -58,6 +58,8 @@ export function stringCodec(defaultValue: string | null = null): FilterCodec<str
 	};
 }
 
+export function booleanCodec(defaultValue: boolean): FilterCodec<boolean>;
+export function booleanCodec(defaultValue?: null): FilterCodec<boolean | null>;
 export function booleanCodec(defaultValue: boolean | null = null): FilterCodec<boolean | null> {
 	return {
 		parse(value) {
